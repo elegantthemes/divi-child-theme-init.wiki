@@ -1,4 +1,3 @@
-## CSS Path
 If you don't have any experience working with preprocessors, this is the best path for you.
 
 #### Step 1: Cloning the Repo
