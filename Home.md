@@ -1,4 +1,4 @@
 Welcome to the Divi Child Theme Wiki page.
 
-* [CSS Path]()
-* [Preprocessor Path]()
+* [CSS Path](/CSS-Path)
+* [Preprocessor Path](/Preprocessor-Path)
